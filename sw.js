@@ -1,4 +1,4 @@
-const SW_VERSION = 1796446048;
+const SW_VERSION = 1796481900;
 const CACHE_NAME = `ve-calc-v${SW_VERSION}`;
 const urlsToCache = [
   './',
